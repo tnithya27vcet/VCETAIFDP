@@ -1,0 +1,13 @@
+cd /Users/prabanandsc/VEC_AI_FDP/D2_S2
+source .venv/bin/activate
+pip install -r requirements-session2.txt
+export HF_HUB_OFFLINE=1
+python 01_download_models.py
+python 02_tokenization.py
+python 03_nlp_pipelines.py
+python 04_model_inference.py
+python 05_faq_matcher.py 
+python 06_faq_gradio_app.py   
+Running on local URL: http://127.0.0.1:7860
+To stop it, go back to the terminal and press Ctrl + C.
+
