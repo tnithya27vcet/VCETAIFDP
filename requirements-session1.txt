@@ -1,0 +1,11 @@
+# Session 1 - ML and DL basics (Session1_ML_DL.ipynb)
+# Install with: pip install -r requirements-session1.txt
+#
+# Library            Used in cells
+numpy              # Cell 1 (version check), Cell 2 (dataset)
+pandas             # Cell 1 (version check), Cell 2 (DataFrame)
+scikit-learn       # Cell 1 (version check), Cell 2, Cell 4, Cell 5
+torch              # Cell 1 (version check), Cell 3, Cell 6
+langchain-ollama   # Cell 1 (LLM test, when Ollama is running locally)
+langchain-groq     # Cell 1 (LLM test, when Ollama is not available)
+python-dotenv      # Cell 1 (loads GROQ_API_KEY from the .env file)
