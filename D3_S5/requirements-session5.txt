@@ -1,0 +1,15 @@
+# Session 5 - Improving RAG and Agents (Groq Cloud version)
+# Install with:  pip install -r requirements-session5.txt
+
+python-dotenv              # reads GROQ_API_KEY from the .env file
+langchain-groq             # LLM: openai/gpt-oss-120b on Groq Cloud (RAG answers + agent)
+langchain-core             # prompts, messages and the @tool decorator
+langchain-huggingface      # embeddings: all-MiniLM-L6-v2 (same as Sessions 2 and 4)
+sentence-transformers      # runs the embedding model AND the cross-encoder re-ranker
+langchain-community        # PyPDFLoader (reads PDF files)
+langchain-text-splitters   # RecursiveCharacterTextSplitter (chunking)
+langchain-chroma           # LangChain connector for ChromaDB
+chromadb                   # the vector database
+pypdf                      # PDF reading library used by PyPDFLoader
+wikipedia                  # Wikipedia tool for the agent (Programs 6-9)
+gradio                     # web page for rag_app_v2.py

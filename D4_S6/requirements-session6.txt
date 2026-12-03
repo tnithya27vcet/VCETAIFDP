@@ -1,0 +1,15 @@
+# Session 6 - Agentic AI with LangGraph (Groq Cloud version)
+# Install with:  pip install -r requirements-session6.txt
+
+python-dotenv              # reads GROQ_API_KEY from the .env file
+langchain-groq             # LLM: openai/gpt-oss-120b on Groq Cloud (agent + writer/reviewer)
+langchain-core             # messages and the @tool decorator
+langgraph                  # builds the agent as a graph: state, nodes, edges, memory
+langchain-huggingface      # embeddings: all-MiniLM-L6-v2 (Groq has no embedding model)
+sentence-transformers      # runs the embedding model on your computer
+langchain-community        # PyPDFLoader (reads PDF files)
+langchain-text-splitters   # RecursiveCharacterTextSplitter (chunking)
+langchain-chroma           # LangChain connector for ChromaDB
+chromadb                   # the vector database
+pypdf                      # PDF reading library used by PyPDFLoader
+gradio                     # web page for agent_app.py
