@@ -1,0 +1,5 @@
+# Session 3 - GenAI and LLMs (Groq Cloud version)
+requests
+langchain-groq
+python-dotenv
+gradio
