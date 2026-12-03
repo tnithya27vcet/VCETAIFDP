@@ -1,0 +1,13 @@
+# Session 4 - Building a RAG Application (Groq Cloud version)
+# Install with:  pip install -r requirements-session4.txt
+
+python-dotenv              # reads GROQ_API_KEY from the .env file
+langchain-groq             # LLM: openai/gpt-oss-120b on Groq Cloud (answers)
+langchain-huggingface      # embeddings: all-MiniLM-L6-v2 (same model as Session 2)
+sentence-transformers      # runs the embedding model on your computer
+langchain-community        # PyPDFLoader (reads PDF files)
+langchain-text-splitters   # RecursiveCharacterTextSplitter (chunking)
+langchain-chroma           # LangChain connector for ChromaDB
+chromadb                   # the vector database
+pypdf                      # PDF reading library used by PyPDFLoader
+gradio                     # web page for rag_app.py
